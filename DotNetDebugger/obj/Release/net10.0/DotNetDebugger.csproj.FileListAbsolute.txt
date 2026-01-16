@@ -1,0 +1,14 @@
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/bin/Release/net10.0/DotNetDebugger
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/bin/Release/net10.0/DotNetDebugger.deps.json
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/bin/Release/net10.0/DotNetDebugger.runtimeconfig.json
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/bin/Release/net10.0/DotNetDebugger.dll
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/bin/Release/net10.0/DotNetDebugger.pdb
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.AssemblyInfoInputs.cache
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.AssemblyInfo.cs
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.csproj.CoreCompileInputs.cache
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.dll
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/refint/DotNetDebugger.dll
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.pdb
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/DotNetDebugger.genruntimeconfig.cache
+/Users/brandonadolf/Programming/cse 325/DotNetDebugger/obj/Release/net10.0/ref/DotNetDebugger.dll

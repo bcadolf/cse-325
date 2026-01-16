@@ -1,0 +1,41 @@
+
+Output showing my new records in Pizza
+HTTP/1.1 200 OK
+Connection: close
+Content-Type: application/json; charset=utf-8
+Date: Fri, 16 Jan 2026 16:32:27 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+[
+  {
+    "id": 1,
+    "name": "Classic Italian",
+    "isGlutenFree": false
+  },
+  {
+    "id": 2,
+    "name": "Veggie",
+    "isGlutenFree": true
+  },
+  {
+    "id": 3,
+    "name": "Pepperoni",
+    "isGlutenFree": false
+  },
+  {
+    "id": 4,
+    "name": "Margerita",
+    "isGlutenFree": false
+  }
+]
+
+
+Working Sales Summary
+Sales Summary
+----------------------------
+ Total Sales: $117,806.57
+
+ Details:
+  Store2.txt: $112,343.34
+  Store1.txt: $5,463.23
