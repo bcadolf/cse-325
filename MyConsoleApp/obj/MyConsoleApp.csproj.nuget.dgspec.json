@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/brandonadolf/Programming/cse 325/MyConsoleApp/MyConsoleApp.csproj": {}
+    "/Users/brandonadolf/Programming/cse325/MyConsoleApp/MyConsoleApp.csproj": {}
   },
   "projects": {
-    "/Users/brandonadolf/Programming/cse 325/MyConsoleApp/MyConsoleApp.csproj": {
+    "/Users/brandonadolf/Programming/cse325/MyConsoleApp/MyConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/brandonadolf/Programming/cse 325/MyConsoleApp/MyConsoleApp.csproj",
+        "projectUniqueName": "/Users/brandonadolf/Programming/cse325/MyConsoleApp/MyConsoleApp.csproj",
         "projectName": "MyConsoleApp",
-        "projectPath": "/Users/brandonadolf/Programming/cse 325/MyConsoleApp/MyConsoleApp.csproj",
+        "projectPath": "/Users/brandonadolf/Programming/cse325/MyConsoleApp/MyConsoleApp.csproj",
         "packagesPath": "/Users/brandonadolf/.nuget/packages/",
-        "outputPath": "/Users/brandonadolf/Programming/cse 325/MyConsoleApp/obj/",
+        "outputPath": "/Users/brandonadolf/Programming/cse325/MyConsoleApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/brandonadolf/.nuget/NuGet/NuGet.Config"
