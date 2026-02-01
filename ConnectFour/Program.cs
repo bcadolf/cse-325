@@ -1,4 +1,6 @@
-using ConnetFour.Components;
+using ConnectFour.Components;
+using ConnectFour;
+
 
 var builder = WebApplication.CreateBuilder(args);
 

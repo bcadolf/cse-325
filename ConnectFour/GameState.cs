@@ -1,4 +1,4 @@
-namespace ConnetFour;
+namespace ConnectFour;
 
 public class GameState
 {

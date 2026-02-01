@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+    <RootNamespace>ConnectFour</RootNamespace>
+    <AssemblyName>ConnectFour</AssemblyName>
   </PropertyGroup>
 
 </Project>
